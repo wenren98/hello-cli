@@ -1,14 +1,14 @@
 {
   "name": "hello-cli-onesimon",
   "version": "1.0.0",
-  "description": "cli demo",
+  "description": "A simple Node.js CLI demo built with commander and chalk",
   "bin": {
     "hello-cli": "./bin/index.js"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": ["cli", "hello-world", "commander", "chalk", "node-cli"],
   "author": "one",
   "license": "ISC",
   "dependencies": {
